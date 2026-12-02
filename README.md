@@ -1,7 +1,6 @@
 # renewcast
 
 [![CI](https://github.com/wouterharinghuizen/renewcast/actions/workflows/ci.yml/badge.svg)](https://github.com/wouterharinghuizen/renewcast/actions/workflows/ci.yml)
-![Rust](https://img.shields.io/badge/rust-1.75%2B-orange)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Weather data by Open-Meteo](https://img.shields.io/badge/weather-Open--Meteo-blue)](https://open-meteo.com/)
 
